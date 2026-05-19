@@ -1,0 +1,55 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+
+# virtual env
+.venv/
+venv/
+env/
+
+# uv and pip
+.uv-cache/
+pip-log.txt
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+
+# data and models, kept out of git on purpose
+data/*.pdf
+data/*.txt
+data/*.md
+chroma_db/
+.cache/
+*.bin
+*.safetensors
+
+# logs and tmp
+*.log
+.tmp/
+tmp/
+
+# os
+.DS_Store
+Thumbs.db
+
+# editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# jupyter
+.ipynb_checkpoints/
+
+# tests and coverage
+.pytest_cache/
+.coverage
+htmlcov/
